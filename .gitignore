@@ -1,0 +1,11 @@
+# System & user files
+.bash_history
+.gitconfig
+.sudo_as_admin_successful
+
+# Editor folders
+.codeoss/
+
+# OS junk
+.DS_Store
+Thumbs.db
